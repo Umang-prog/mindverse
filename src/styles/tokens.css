@@ -1,0 +1,74 @@
+:root {
+  color-scheme: dark;
+
+  /* Atmospheric Foundation */
+  --bg-abyss: #04060b;
+  --bg-navy: #080d18;
+  --bg-elevated: #0c1424;
+  --bg-surface: #10192b;
+  --bg-glass: rgba(8, 13, 24, 0.82);
+
+  /* Ink & Typography Hierarchy */
+  --ink-primary: #edf2f7;
+  --ink-secondary: #a8b7cc;
+  --ink-muted: #70829c;
+  --ink-subtle: #4b5c75;
+
+  /* Controlled Scientific Accents */
+  --accent-blue: #4f9cf9;
+  --accent-cyan: #38bdf8;
+  --accent-cyan-soft: rgba(56, 189, 248, 0.14);
+  --accent-violet: #8b5cf6;
+  --accent-violet-soft: rgba(139, 92, 246, 0.12);
+  --accent-amber: #e2a74f;
+  --accent-emerald: #34d399;
+
+  /* Structural Rules */
+  --border-hairline: rgba(148, 179, 214, 0.14);
+  --border-strong: rgba(148, 179, 214, 0.28);
+  --border-focus: #38bdf8;
+
+  /* Typography Families */
+  --font-serif: 'Newsreader', 'Noto Sans Devanagari', Georgia, serif;
+  --font-sans: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Reading Scale (dynamically adjusted via data-text-scale) */
+  --read-size: 1.04rem;
+  --read-leading: 1.74;
+
+  /* Spacing & Layout */
+  --nav-height: 58px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --measure: 68ch;
+  --max-width: 1180px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 160ms;
+  --dur-med: 280ms;
+}
+
+html[data-text-scale='sm'] {
+  --read-size: 0.94rem;
+  --read-leading: 1.68;
+}
+
+html[data-text-scale='md'] {
+  --read-size: 1.04rem;
+  --read-leading: 1.74;
+}
+
+html[data-text-scale='lg'] {
+  --read-size: 1.16rem;
+  --read-leading: 1.8;
+}
+
+html[data-text-scale='xl'] {
+  --read-size: 1.3rem;
+  --read-leading: 1.84;
+}
