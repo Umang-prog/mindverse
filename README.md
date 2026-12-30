@@ -4,6 +4,15 @@
 
 MINDVERSE is an Android-first scientific exploration platform dedicated to understanding human brain anatomy, neuroscience, neurobiology, memory, consciousness, perception, emotion, and human behaviour.
 
+## Direct Downloads from GitHub
+
+- **Android APK (`v1.0.0` Debug)**: [Download `mindverse-v1.0.0-debug.apk`](https://github.com/Umang-prog/mindverse/raw/main/releases/mindverse-v1.0.0-debug.apk)
+- **Full Source ZIP**: [Download Source Archive](https://github.com/Umang-prog/mindverse/archive/refs/heads/main.zip)
+- **Clone via Git**:
+  ```bash
+  git clone https://github.com/Umang-prog/mindverse.git
+  ```
+
 ## Key Capabilities
 
 - **20 Independent Knowledge Domains** organized across four epistemological pillars:
@@ -20,10 +29,6 @@ MINDVERSE is an Android-first scientific exploration platform dedicated to under
   5. **Cognitive Psychology Laboratory** — Live millisecond-timed Stroop Interference (English & Hindi), Feature vs. Conjunction Visual Search, and Kahneman–Tversky Framing & Bayesian calibration.
 - **Complete Bilingual System**: Instant switching between **English** and **Hindi (`हिन्दी`)** with offline-bundled typography.
 - **Android Hardware Optimization**: Adaptive DPR/quality tiering, off-screen WebGL pausing, hardware back-button support via Capacitor, and 2D SVG anatomical fallbacks.
-
-## Download Android APK
-
-Download the compiled debug APK directly from the **GitHub Releases** page (`mindverse-v1.0.0-debug.apk`).
 
 ## Local Development & Build
 
